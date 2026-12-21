@@ -9,7 +9,7 @@ The project is based on the TTGO T7 (v1.4), CJMCU-117
 10DOF sensor module (MS5611 + MPU-9250), ATGM336H
 GPS/BeiDou module and an SD card interface.
 
-## Demo Video
+## Playable link
 
 ▶️ [Watch Demo Video](https://youtu.be/FizveutyCNM)
 
